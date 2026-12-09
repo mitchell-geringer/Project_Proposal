@@ -1,0 +1,15 @@
+# Downloaded MRI image dataset
+/data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environments and editor files
+.venv/
+venv/
+.DS_Store

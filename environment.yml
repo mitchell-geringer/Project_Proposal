@@ -1,0 +1,18 @@
+name: project-proposal
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - jupyterlab
+  - ipykernel
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - opencv
+  - pillow
+  - pytorch
+  - torchvision
+  - pip:
+      - kagglehub
