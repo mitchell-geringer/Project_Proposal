@@ -42,6 +42,7 @@ Project_Proposal/
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
+├── environment.yml
 ├── get_data.py
 ├── data_check.ipynb
 └── data/               # Created automatically by get_data.py (ignored by Git)
