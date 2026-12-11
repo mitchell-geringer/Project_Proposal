@@ -1,5 +1,5 @@
 # 1. Research Question
-Can a fine-tuned convolutional neural network trained on 2D brain MRI slices predict tumor subtype (glioma, meningioma, pituitary tumor, or no tumor) better than a multinomial logistic regression classifier trained on PCA-reduced pixel intensities, measured by macro-averaged F1 score?
+Can a convolutional neural network trained from scratch on 2D brain MRI slices predict tumor subtype (glioma, meningioma, pituitary tumor, or no tumor) better than a multinomial logistic regression classifier trained on PCA-reduced pixel intensities, measured by macro-averaged F1 score?
 
 # 2. Motivation
 Identifying whether a brain scan shows no tumor or one of three common tumor types—each requiring vastly different medical care, from routine monitoring to urgent surgery—is a vital diagnostic step where speed and accuracy directly affect patient outcomes. Scientifically, testing a neural network against a simpler, compressed-pixel baseline reveals whether reliably spotting these tumors requires recognizing fine-grained shapes and local tissue patterns, or if broad brightness differences across the scan are enough. In practice, doctors, hospitals, and clinics with limited specialist access could use these findings to build automated screening tools that flag urgent scans faster and offer a reliable second opinion alongside human experts.
